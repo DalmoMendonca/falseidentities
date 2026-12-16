@@ -1,7 +1,7 @@
 import templeModelControl from "../../../../temple-model-control.cjs";templeModelControl.configure({ appId: "fc2044b616d56fd5c6b333b6a00a05cc" });import { NextResponse } from "next/server";
 import { DATASET } from "@/lib/data";
 
-const MODEL = process.env.OPENAI_MODEL || "gpt-5-nano";
+const MODEL = process.env.OPENAI_MODEL || "gpt-6-luna";
 const API_KEY = process.env.OPENAI_API_KEY;
 
 async function templeOriginalPOST(req: Request) {
